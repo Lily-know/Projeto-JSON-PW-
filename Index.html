@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aprendendo JSON</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Aprendendo JSON</h1>
+        <p>Conhecendo os principais conceitos de JSON</p>
+    </header>
+
+    <!-- Menu de navegação -->
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#syntax">JSON Syntax</a>
+        <a href="#values">JSON Values</a>
+        <a href="#parse">JSON Parse</a>
+        <a href="#stringify">JSON Stringify</a>
+        <a href="#fontes">Fontes</a>
+    </nav>
+      <div class="container"><!-- contém o aside e o main-->
+         <main>
+    <main>
+
+        <!-- Introdução -->
+        <section id="inicio" class="card">
+            <h2>O que é JSON?</h2>
+
+            <p>
+                JSON significa JavaScript Object Notation.
+                É um formato utilizado para organizar,
+                armazenar e compartilhar informações.
+            </p>
+
+            <p>
+                Ele é muito utilizado em sites, aplicativos,
+                sistemas e APIs para enviar e receber dados.
+            </p>
+
+            <p>
+                Vamos conhecer quatro conceitos importantes
+                para entender como funciona o JSON.
+            </p>
+        </section>
+
+        <!-- JSON Syntax -->
+        <section id="syntax" class="card">
+            <h2>1. JSON Syntax (Sintaxe JSON)</h2>
+
+            <p>
+                JSON Syntax é o conjunto de regras utilizadas
+                para escrever informações no formato JSON.
+            </p>
+
+            <p>Algumas regras importantes são:</p>
+
+            <ul>
+                <li>Utilizar chaves { } para criar objetos.</li>
+                <li>Utilizar colchetes [ ] para criar listas.</li>
+                <li>Escrever os nomes das propriedades com aspas duplas.</li>
+                <li>Separar os nomes e valores com dois pontos (:).</li>
+                <li>Separar as informações com vírgulas.</li>
+            </ul>
+
+            <h3>Exemplo:</h3>
+
+            <pre>
+{
+    "nome": "Maria",
+    "idade": 20,
+    "cidade": "São Paulo"
+}
+            </pre>
+
+            <p>
+                Nesse exemplo, temos um objeto com três
+                informações: nome, idade e cidade.
+            </p>
+        </section>
+
+        <!-- JSON Values -->
+        <section id="values" class="card">
+            <h2>2. JSON Values (Valores JSON)</h2>
+
+            <p>
+                JSON Values são os tipos de valores que
+                podemos utilizar para representar informações.
+            </p>
+
+            <p>Existem seis tipos principais:</p>
+
+            <ul>
+                <li><strong>String:</strong> texto entre aspas duplas.</li>
+                <li><strong>Number:</strong> números inteiros ou decimais.</li>
+                <li><strong>Boolean:</strong> valores true ou false.</li>
+                <li><strong>Null:</strong> representa um valor vazio.</li>
+                <li><strong>Object:</strong> conjunto de informações entre chaves.</li>
+                <li><strong>Array:</strong> lista de informações entre colchetes.</li>
+            </ul>
+
+            <h3>Exemplo:</h3>
+
+            <pre>
+{
+    "nome": "Carlos",
+    "idade": 25,
+    "altura": 1.75,
+    "aprovado": true,
+    "observacao": null,
+    "disciplinas": ["HTML", "CSS", "JavaScript"]
+}
+            </pre>
+
+            <p>
+                Observe que cada informação possui um tipo
+                diferente de valor.
+            </p>
+        </section>
+
+        <!-- JSON Parse -->
+        <section id="parse" class="card">
+            <h2>3. JSON Parse (Converter JSON)</h2>
+
+            <p>
+                JSON Parse é utilizado para transformar
+                um texto no formato JSON em um objeto
+                JavaScript.
+            </p>
+
+            <p>
+                Para isso, utilizamos o método
+                <strong>JSON.parse()</strong>.
+            </p>
+
+            <h3>Exemplo:</h3>
+
+            <pre>
+// Texto no formato JSON
+let texto = '{"nome":"Ana","idade":18}';
+
+// Transformando em objeto JavaScript
+let aluno = JSON.parse(texto);
+
+// Mostrando o nome
+console.log(aluno.nome);
+            </pre>
+
+            <p>
+                Resultado: Ana
+            </p>
+
+            <p>
+                Ou seja, o JSON.parse() permite acessar
+                e utilizar os dados dentro do JavaScript.
+            </p>
+        </section>
+
+        <!-- JSON Stringify -->
+        <section id="stringify" class="card">
+            <h2>4. JSON Stringify (Transformar em JSON)</h2>
+
+            <p>
+                JSON Stringify faz o processo contrário
+                do JSON Parse.
+            </p>
+
+            <p>
+                Ele transforma um objeto JavaScript em
+                um texto no formato JSON.
+            </p>
+
+            <p>
+                Para isso, utilizamos o método
+                <strong>JSON.stringify()</strong>.
+            </p>
+
+            <h3>Exemplo:</h3>
+
+            <pre>
+// Criando um objeto JavaScript
+let aluno = {
+    nome: "Pedro",
+    idade: 22
+};
+
+// Transformando em texto JSON
+let texto = JSON.stringify(aluno);
+
+console.log(texto);
+            </pre>
+
+            <p>Resultado:</p>
+
+            <pre>
+{"nome":"Pedro","idade":22}
+            </pre>
+
+            <p>
+                Dessa forma, podemos transformar objetos
+                em textos JSON para compartilhar ou armazenar dados.
+            </p>
+        </section>
+
+        <!-- Resumo -->
+        <section class="card">
+            <h2>Resumo do aprendizado</h2>
+
+            <p><strong>JSON Syntax:</strong> regras para escrever JSON.</p>
+
+            <p><strong>JSON Values:</strong> tipos de valores utilizados no JSON.</p>
+
+            <p><strong>JSON Parse:</strong> transforma texto JSON em objeto JavaScript.</p>
+
+            <p><strong>JSON Stringify:</strong> transforma objeto JavaScript em texto JSON.</p>
+
+            <p>
+                Esses quatro conceitos são importantes para
+                quem está começando a aprender programação.
+            </p>
+        </section>
+
+        <!-- Fontes pesquisadas -->
+        <section id="fontes" class="card">
+            <h2>Fontes pesquisadas</h2>
+
+            <p>Para desenvolver este trabalho, foram utilizadas
+                as seguintes fontes de estudo:
+            </p>
+
+            <ul>
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON"
+                       target="_blank">
+                        MDN - Introdução ao JSON
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse"
+                       target="_blank">
+                        MDN - JSON.parse()
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify"
+                       target="_blank">
+                        MDN - JSON.stringify()
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.json.org/json-pt.html"
+                       target="_blank">
+                        JSON.org - Introdução ao JSON
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Atividade Prática Individual</p>
+        <p>Estudando Programação - HTML, CSS e JSON</p>
+    </footer>
+
+</body>
+</html>
